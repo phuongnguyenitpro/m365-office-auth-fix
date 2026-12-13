@@ -1,0 +1,4 @@
+*.json
+*.log
+*.reg.bak
+backup/
