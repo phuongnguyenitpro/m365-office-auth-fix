@@ -4,7 +4,21 @@
 
 PhuongIT báo cáo đã thử thành công file REG của MTn. Chưa xác nhận nguyên nhân gốc hoặc liên hệ với Windows Update. IE11 Edge Mode là chế độ tài liệu MSHTML, không phải Edge Chromium.
 
-## Thực hiện
+## Cách 1 – Chạy trực tiếp file REG (nhanh)
+
+1. Lưu tài liệu và đóng toàn bộ ứng dụng Office.
+2. **Bắt buộc backup Registry trước khi chạy.** Mở PowerShell tại thư mục source bằng tài khoản bị lỗi:
+   ```powershell
+   .\scripts\Backup-OfficeRegistry.ps1 -BackupPath "$env:LOCALAPPDATA\PhuongIT\OfficeAuth\original.json"
+   ```
+   Kiểm tra backup thành công; không ghi đè backup gốc. Nếu backup thất bại, dừng lại.
+3. Mở thư mục `registry`, nhấp đúp [Fix_Office_SignIn_IE11.reg](registry/Fix_Office_SignIn_IE11.reg) và xác nhận Yes để import bằng đúng tài khoản bị lỗi.
+4. **Khởi động lại máy tính (Reboot).**
+5. Mở Office, đăng nhập lại và kiểm tra File > Account.
+
+Đây là workaround tạm thời, không phải bản sửa lỗi chính thức. Nếu cần hoàn tác, dùng Restore-OfficeRegistry.ps1 với backup gốc.
+
+## Cách 2 – Thực hiện bằng PowerShell
 1. Lưu tài liệu, đóng Office. Mở PowerShell bằng chính tài khoản bị lỗi.
 2. Chạy lệnh backup và apply dưới đây (bỏ -WhatIf sau khi kiểm tra).
 ```powershell
