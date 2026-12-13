@@ -1,0 +1,2 @@
+# Incident OP1589375
+Microsoft Service Health screenshot supplied by PhuongIT: service degradation, start displayed 12 December 2026 18:57:09. Some users attempting sign-in may be affected. Geographic scope and final resolution not established by the supplied screenshot. Local screenshot shows Office build 16.0.20625.20206, Line 232, Char 3, endpoint odc.officeapps.live.com/odc/v2.1/hrd. No claim of global outage.
