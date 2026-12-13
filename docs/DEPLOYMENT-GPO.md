@@ -1,0 +1,2 @@
+# GPO pilot
+User Configuration > Preferences > Windows Settings > Registry. HKCU, FEATURE_BROWSER_EMULATION under Software\Microsoft\Internet Explorer\Main\FeatureControl. DWORD decimal 11001. Start with Word, Excel, PowerPoint for affected pilot users. Capture original values before GPP applies; GPP Update alone does not preserve originals. Disable the applying policy before rollback. Validate add-ins, authentication and licensing. Expand only after UAT; do not deploy to all users by default.
