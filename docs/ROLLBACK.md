@@ -1,0 +1,2 @@
+# Rollback
+Use Restore-OfficeRegistry.ps1 with the original JSON backup on the same machine and user. Close Office and stop any applying GPO first. Review intervening changes. Values absent before apply are deleted; existing values and types restored. An empty registry key may remain. If no original backup exists, exact restoration is impossible; consult IT rather than deleting all values blindly.
