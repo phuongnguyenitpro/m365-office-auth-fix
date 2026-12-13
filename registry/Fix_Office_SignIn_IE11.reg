@@ -1,0 +1,11 @@
+﻿Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Microsoft\Internet Explorer\Main\FeatureControl\FEATURE_BROWSER_EMULATION]
+"WINWORD.EXE"=dword:00002af9
+"EXCEL.EXE"=dword:00002af9
+"POWERPNT.EXE"=dword:00002af9
+"OUTLOOK.EXE"=dword:00002af9
+"ONENOTE.EXE"=dword:00002af9
+"MSACCESS.EXE"=dword:00002af9
+"MSOSYNC.EXE"=dword:00002af9
+"OfficeClickToRun.exe"=dword:00002af9
